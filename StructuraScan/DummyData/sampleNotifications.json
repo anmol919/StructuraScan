@@ -1,0 +1,43 @@
+[
+  {
+    "id": "97C8A96C-2E65-4C92-A3A1-3E648F8D967D",
+    "title": "Critical Defect Detected",
+    "description": "High-severity crack found in Building A foundation.",
+    "time": "2 min ago",
+    "type": "Scan",
+    "isRead": false
+  },
+  {
+    "id": "C67A12CA-21FA-4E4A-9B6B-89C6C5771BD2",
+    "title": "Report Generated",
+    "description": "Weekly defect analysis report for Metro Station is ready.",
+    "time": "1 hour ago",
+    "type": "Report",
+    "isRead": false
+  },
+  {
+    "id": "F1CD3A53-CF8E-42FE-BB23-64DF0BE2B627",
+    "title": "AI Model Updated",
+    "description": "Crack detection accuracy improved by 15% with latest AI model.",
+    "time": "3 hours ago",
+    "type": "System",
+    "isRead": true
+  },
+  {
+    "id": "2F8A3E1F-61AE-4E61-A7ED-E2A50DD784C4",
+    "title": "Scan Completed",
+    "description": "Building C inspection completed — 3 defects found.",
+    "time": "5 hours ago",
+    "type": "Scan",
+    "isRead": true
+  },
+  {
+    "id": "3A66C5AF-9E9B-4AAA-99BB-5A528AF71993",
+    "title": "Deadline Reminder",
+    "description": "Harbor Complex inspection due in 2 days.",
+    "time": "1 day ago",
+    "type": "Project",
+    "isRead": false
+  }
+]
+

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "86F26F05-BC36-4B9C-995C-AEFCB72A2ABF",
+    "projectID": "943D8EEA-EF3B-4B10-A330-944F5D0CB2E7",
+    "reportType": "Summary",
+    "dateRange": {
+      "startDate": "2024-03-01T00:00:00Z",
+      "endDate": "2024-03-31T00:00:00Z"
+    },
+    "generatedDate": "2024-03-31T00:00:00Z",
+    "fileSize": 2.4,
+    "fileFormat": "PDF",
+    "shareableLink": null
+  },
+  {
+    "id": "2CA41C3F-496D-46D3-B4F1-3C596FE3F5F7",
+    "projectID": "4753406F-048A-49ED-B7C5-85D131B0EA7C",
+    "reportType": "Detailed",
+    "dateRange": {
+      "startDate": "2024-03-01T00:00:00Z",
+      "endDate": "2024-03-28T00:00:00Z"
+    },
+    "generatedDate": "2024-03-28T00:00:00Z",
+    "fileSize": 4.2,
+    "fileFormat": "PDF",
+    "shareableLink": null
+  },
+  {
+    "id": "B7A3D583-D6E1-4F66-9C30-ED58BAE5C4E0",
+    "projectID": "B4F87B88-E364-48E5-A1AE-1A7E2FFD914E",
+    "reportType": "Summary",
+    "dateRange": {
+      "startDate": "2024-01-01T00:00:00Z",
+      "endDate": "2024-03-25T00:00:00Z"
+    },
+    "generatedDate": "2024-03-25T00:00:00Z",
+    "fileSize": 3.1,
+    "fileFormat": "Excel",
+    "shareableLink": null
+  }
+]
+

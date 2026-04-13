@@ -1,0 +1,38 @@
+{
+  "images" : [
+    {
+      "filename" : "A premium minimal iOS app icon for a crack detection and inspection app, featuring a clean white sca.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    },
+    {
+      "appearances" : [
+        {
+          "appearance" : "luminosity",
+          "value" : "dark"
+        }
+      ],
+      "filename" : "A premium minimal iOS app icon for a crack detection and inspection app, featuring a clean white sca 1.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    },
+    {
+      "appearances" : [
+        {
+          "appearance" : "luminosity",
+          "value" : "tinted"
+        }
+      ],
+      "filename" : "A premium minimal iOS app icon for a crack detection and inspection app, featuring a clean white sca 2.png",
+      "idiom" : "universal",
+      "platform" : "ios",
+      "size" : "1024x1024"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

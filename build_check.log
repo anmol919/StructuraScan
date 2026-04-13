@@ -1,0 +1,216 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project StructuraScan.xcodeproj -scheme StructuraScan -destination "generic/platform=iOS Simulator" build
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  swift-clocks: https://github.com/pointfreeco/swift-clocks @ 1.0.6
+  swift-crypto: https://github.com/apple/swift-crypto.git @ 4.2.0
+  swift-http-types: https://github.com/apple/swift-http-types.git @ 1.5.1
+  Supabase: https://github.com/supabase/supabase-swift.git @ 2.41.1
+  xctest-dynamic-overlay: https://github.com/pointfreeco/xctest-dynamic-overlay @ 1.9.0
+  swift-concurrency-extras: https://github.com/pointfreeco/swift-concurrency-extras @ 1.3.2
+  swift-asn1: https://github.com/apple/swift-asn1.git @ 1.5.1
+
+2026-03-11 12:21:10.041 xcodebuild[21957:337544] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (23 targets)
+    Target 'StructuraScan' in project 'StructuraScan'
+        ➜ Explicit dependency on target 'Supabase' in project 'Supabase'
+    Target 'Supabase' in project 'Supabase'
+        ➜ Explicit dependency on target 'Supabase' in project 'Supabase'
+        ➜ Explicit dependency on target 'Functions' in project 'Supabase'
+        ➜ Explicit dependency on target 'PostgREST' in project 'Supabase'
+        ➜ Explicit dependency on target 'Auth' in project 'Supabase'
+        ➜ Explicit dependency on target 'Realtime' in project 'Supabase'
+        ➜ Explicit dependency on target 'Storage' in project 'Supabase'
+        ➜ Explicit dependency on target 'Helpers' in project 'Supabase'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'HTTPTypes' in project 'swift-http-types'
+        ➜ Explicit dependency on target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'Crypto' in project 'swift-crypto'
+        ➜ Explicit dependency on target 'IssueReporting' in project 'xctest-dynamic-overlay'
+    Target 'Supabase' in project 'Supabase'
+        ➜ Explicit dependency on target 'Helpers' in project 'Supabase'
+        ➜ Explicit dependency on target 'Auth' in project 'Supabase'
+        ➜ Explicit dependency on target 'Functions' in project 'Supabase'
+        ➜ Explicit dependency on target 'PostgREST' in project 'Supabase'
+        ➜ Explicit dependency on target 'Realtime' in project 'Supabase'
+        ➜ Explicit dependency on target 'Storage' in project 'Supabase'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'HTTPTypes' in project 'swift-http-types'
+        ➜ Explicit dependency on target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'Crypto' in project 'swift-crypto'
+        ➜ Explicit dependency on target 'IssueReporting' in project 'xctest-dynamic-overlay'
+    Target 'Storage' in project 'Supabase'
+        ➜ Explicit dependency on target 'Helpers' in project 'Supabase'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'HTTPTypes' in project 'swift-http-types'
+        ➜ Explicit dependency on target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+    Target 'Realtime' in project 'Supabase'
+        ➜ Explicit dependency on target 'Helpers' in project 'Supabase'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'HTTPTypes' in project 'swift-http-types'
+        ➜ Explicit dependency on target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'IssueReporting' in project 'xctest-dynamic-overlay'
+    Target 'PostgREST' in project 'Supabase'
+        ➜ Explicit dependency on target 'Helpers' in project 'Supabase'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'HTTPTypes' in project 'swift-http-types'
+        ➜ Explicit dependency on target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+    Target 'Functions' in project 'Supabase'
+        ➜ Explicit dependency on target 'Helpers' in project 'Supabase'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'HTTPTypes' in project 'swift-http-types'
+        ➜ Explicit dependency on target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+    Target 'Auth' in project 'Supabase'
+        ➜ Explicit dependency on target 'Helpers' in project 'Supabase'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'HTTPTypes' in project 'swift-http-types'
+        ➜ Explicit dependency on target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'Crypto' in project 'swift-crypto'
+    Target 'Crypto' in project 'swift-crypto'
+        ➜ Explicit dependency on target 'Crypto' in project 'swift-crypto'
+        ➜ Explicit dependency on target 'swift-crypto_Crypto' in project 'swift-crypto'
+    Target 'Crypto' in project 'swift-crypto'
+        ➜ Explicit dependency on target 'swift-crypto_Crypto' in project 'swift-crypto'
+    Target 'swift-crypto_Crypto' in project 'swift-crypto' (no dependencies)
+    Target 'Helpers' in project 'Supabase'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'HTTPTypes' in project 'swift-http-types'
+        ➜ Explicit dependency on target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+    Target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'IssueReportingPackageSupport' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'IssueReporting' in project 'xctest-dynamic-overlay'
+    Target 'XCTestDynamicOverlay' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'IssueReportingPackageSupport' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'IssueReporting' in project 'xctest-dynamic-overlay'
+    Target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'IssueReporting' in project 'xctest-dynamic-overlay'
+    Target 'Clocks' in project 'swift-clocks'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'IssueReporting' in project 'xctest-dynamic-overlay'
+    Target 'IssueReporting' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'IssueReporting' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'IssueReportingPackageSupport' in project 'xctest-dynamic-overlay'
+    Target 'IssueReporting' in project 'xctest-dynamic-overlay'
+        ➜ Explicit dependency on target 'IssueReportingPackageSupport' in project 'xctest-dynamic-overlay'
+    Target 'IssueReportingPackageSupport' in project 'xctest-dynamic-overlay' (no dependencies)
+    Target 'HTTPTypes' in project 'swift-http-types'
+        ➜ Explicit dependency on target 'HTTPTypes' in project 'swift-http-types'
+    Target 'HTTPTypes' in project 'swift-http-types' (no dependencies)
+    Target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+        ➜ Explicit dependency on target 'ConcurrencyExtras' in project 'swift-concurrency-extras'
+    Target 'ConcurrencyExtras' in project 'swift-concurrency-extras' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/ibtool --version --output-format xml1
+
+ExecuteExternalTool /usr/bin/what -q /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/coremlc
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ReadFileContents /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/share/docc/features.json
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/coremlc generate /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/CrackModel.mlpackage /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/DerivedSources/CoreMLGenerated/CrackModel --dry-run yes --deployment-target 26.0 --sdkroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk --platform ios --output-partial-info-plist /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/CrackModel-CoreMLPartialInfo.plist --container bundle-resources --language Swift --swift-version 5.0
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 67284eb1b6ec9167ce62b4aaa79866fb
+Build description path: /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/XCBuildData/67284eb1b6ec9167ce62b4aaa79866fb.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk /Users/anmolmehta/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-7d00a8b37fbd7999ea79df8ebc024bf0.sdkstatcache
+    cd /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -o /Users/anmolmehta/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator26.2-23C57-7d00a8b37fbd7999ea79df8ebc024bf0.sdkstatcache
+
+ProcessInfoPlistFile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/swift-crypto_Crypto.bundle/Info.plist /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/swift-crypto_Crypto.build/empty-swift-crypto_Crypto.plist (in target 'swift-crypto_Crypto' from project 'swift-crypto')
+    cd /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/SourcePackages/checkouts/swift-crypto
+    builtin-infoPlistUtility /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/swift-crypto.build/Debug-iphonesimulator/swift-crypto_Crypto.build/empty-swift-crypto_Crypto.plist -producttype com.apple.product-type.bundle -expandbuildsettings -format binary -platform iphonesimulator -o /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/swift-crypto_Crypto.bundle/Info.plist
+
+CompileStoryboard /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard (in target 'StructuraScan' from project 'StructuraScan')
+    cd /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan
+    /Applications/Xcode.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module StructuraScan --output-partial-info-plist /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/homescreen-SBPartialInfo.plist --auto-activate-custom-fonts --target-device iphone --target-device ipad --minimum-deployment-target 26.0 --output-format human-readable-text /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard --compilation-directory /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build
+/* com.apple.ibtool.document.warnings */
+/Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard:jWa-r3-M3w: warning: Prototype table cells must have reuse identifiers [9]
+/Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard:CDH-xA-blJ: warning: Prototype table cells must have reuse identifiers [9]
+/Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard:w41-sL-tdp: warning: Prototype table cells must have reuse identifiers [9]
+/Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard:1h0-DM-TO6: warning: Prototype table cells must have reuse identifiers [9]
+/Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard:Y47-Hd-Ft6: warning: “Privacy and Security“ is unreachable because it has no entry points, and no identifier for runtime access via -[UIStoryboard instantiateViewControllerWithIdentifier:]. [9]
+/Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard:ixx-Oy-UOG: warning: Prototype table cells must have reuse identifiers [9]
+/Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard:uDz-1s-QcB: warning: Prototype table cells must have reuse identifiers [9]
+/Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard:x8F-Dl-DgZ: warning: Prototype table cells must have reuse identifiers [9]
+/Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/ViewController+StoryBoard/Dashboard/homescreen.storyboard:7iH-J9-xwN: warning: “Account Setting“ is unreachable because it has no entry points, and no identifier for runtime access via -[UIStoryboard instantiateViewControllerWithIdentifier:]. [9]
+
+ProcessInfoPlistFile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/Info.plist /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/Info.plist (in target 'StructuraScan' from project 'StructuraScan')
+    cd /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan
+    builtin-infoPlistUtility /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan/StructuraScan/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/homescreen-SBPartialInfo.plist -additionalcontentfile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Notification-SBPartialInfo.plist -additionalcontentfile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Project-SBPartialInfo.plist -additionalcontentfile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Report-SBPartialInfo.plist -additionalcontentfile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Base.lproj/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Base.lproj/Main-SBPartialInfo.plist -additionalcontentfile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/CrackModel-CoreMLPartialInfo.plist -additionalcontentfile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/swift-crypto_Crypto.bundle -o /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/Info.plist
+
+LinkStoryboards (in target 'StructuraScan' from project 'StructuraScan')
+    cd /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan
+    /Applications/Xcode.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module StructuraScan --target-device iphone --target-device ipad --minimum-deployment-target 26.0 --output-format human-readable-text --link /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/homescreen.storyboardc /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Notification.storyboardc /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Project.storyboardc /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Report.storyboardc /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Base.lproj/LaunchScreen.storyboardc /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/Base.lproj/Main.storyboardc
+
+CopySwiftLibs /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app (in target 'StructuraScan' from project 'StructuraScan')
+    cd /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/StructuraScan.debug.dylib --scan-folder /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/Frameworks --scan-folder /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/PlugIns --scan-folder /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/SystemExtensions --scan-folder /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Intermediates.noindex/StructuraScan.build/Debug-iphonesimulator/StructuraScan.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+CodeSign /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/StructuraScan.debug.dylib (in target 'StructuraScan' from project 'StructuraScan')
+    cd /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/StructuraScan.debug.dylib
+/Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/StructuraScan.debug.dylib: replacing existing signature
+
+CodeSign /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/__preview.dylib (in target 'StructuraScan' from project 'StructuraScan')
+    cd /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/__preview.dylib
+/Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app/__preview.dylib: replacing existing signature
+
+CodeSign /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app (in target 'StructuraScan' from project 'StructuraScan')
+    cd /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app
+/Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app: replacing existing signature
+
+Validate /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app (in target 'StructuraScan' from project 'StructuraScan')
+    cd /Users/anmolmehta/Desktop/AlphaBuilds-iOS-App/StructuraScan
+    builtin-validationUtility /Users/anmolmehta/Library/Developer/Xcode/DerivedData/StructuraScan-gnumsnfkjawffrdqjtxkjqtvcnfp/Build/Products/Debug-iphonesimulator/StructuraScan.app -shallow-bundle -infoplist-subpath Info.plist
+
+** BUILD SUCCEEDED **
+

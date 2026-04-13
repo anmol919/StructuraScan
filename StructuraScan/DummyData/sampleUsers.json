@@ -1,0 +1,38 @@
+[
+  {
+    "id": "D36F1314-9A85-4327-A4C3-FEA5C3799D2E",
+    "profileInfo": {
+      "fullName": "Vasu",
+      "jobTitle": "Senior Inspector",
+      "company": "BulldSafe Engineering",
+      "email": "john.smith@cracktrack.com",
+      "phoneNumber": "+1 (555) 123-4567",
+      "location": "San Francisco, CA",
+      "bio": "Experienced structural inspector specializing in concrete crack analysis."
+    },
+    "accountSettings": {
+      "name": "",
+      "email": "john.smith@cracktrack.com",
+      "phoneNumber": "+1 (555) 123-4567",
+      "jobTitle": "Senior Inspector",
+      "password": "123",
+      "companyInfo": {
+        "company": "BulldSafe Engineering",
+        "department": "Structural Inspection",
+        "employeeID": "EMP-2024-001"
+        
+      },
+      "twoFactorEnabled": false
+    },
+    "statistics": {
+      "inspectionsCount": 47,
+      "projectsCount": 12,
+      "reportsCount": 23
+    },
+    "projectIDs": [
+      "86F26F05-BC36-4B9C-995C-AEFCB72A2ABF",
+      "4753406F-048A-49ED-B7C5-85D131B0EA7C",
+      "B4F87B88-E364-48E5-A1AE-1A7E2FFD914E"
+    ]
+  }
+]

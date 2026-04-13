@@ -1,0 +1,41 @@
+[
+  {
+    "id": "86F26F05-BC36-4B9C-995C-AEFCB72A2ABF",
+    "name": "Downtown Office Complex",
+    "location": "New York, NY",
+    "description": "High-rise office building structural assessment",
+    "status": "Active",
+    "imageData": null,
+    "startDate": "2024-01-01T10:00:00Z",
+    "expectedCompletionDate": "2024-07-01T10:00:00Z",
+    "projectManager": "Sarah Johnson",
+    "inspectionIDs": ["F6AF9005-A0DF-417F-846F-3E0979312CC4", "5788EE80-401A-43B7-B1F2-867057359E6C", "B1830AC3-506A-45C9-9D2B-948E1BF2FF32"],
+    "reportID": null
+  },
+  {
+    "id": "4753406F-048A-49ED-B7C5-85D131B0EA7C",
+    "name": "Residential Tower Block A",
+    "location": "Los Angeles, CA",
+    "description": "Residential building crack monitoring",
+    "status": "Active",
+    "imageData": null,
+    "startDate": "2023-12-01T10:00:00Z",
+    "expectedCompletionDate": "2024-05-01T10:00:00Z",
+    "projectManager": "Sarah Johnson",
+    "inspectionIDs": ["3B6C470A-B976-4423-B574-238CCADDFA25", "FD285BE5-25D9-4F84-A641-2CC0C6C84B01"],
+    "reportID": null
+  },
+  {
+    "id": "B4F87B88-E364-48E5-A1AE-1A7E2FFD914E",
+    "name": "Bridge Rehabilitation",
+    "location": "Chicago, IL",
+    "description": "Bridge structural rehabilitation project",
+    "status": "Pending",
+    "imageData": null,
+    "startDate": "2023-12-15T10:00:00Z",
+    "expectedCompletionDate": "2024-09-15T10:00:00Z",
+    "projectManager": "Sarah Johnson",
+    "inspectionIDs": ["EEE59B88-E8EB-43B2-87B5-B1A256A630A2", "C068D269-C462-493B-B367-A88F39C6B739"],
+    "reportID": null
+  }
+]
